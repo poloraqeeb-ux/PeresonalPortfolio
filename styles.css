@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #b7b7b7bb, #b43d3d);
+
+
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    width: 1100px;
+    height: 520px;
+    background: #fff;
+    border-radius: 30px;
+    display: flex;
+    padding: 50px;
+    gap: 50px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+/* SIDE NAV */
+.side-nav {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.side-nav a {
+    color: #888;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.side-nav .active {
+    color: #000;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.side-nav a:hover {
+    transform: scale(1.1);
+}
+
+
+/* TEXT AREA */
+.text-area {
+    flex: 1;
+    position: relative;
+
+
+}
+
+.profile {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.text-area h1 {
+    font-size: 45px;
+    line-height: 1.1;
+    margin-top: 60px;
+    font-family: Playfair Display, serif;
+}
+
+.desc {
+    font-size: 15px;
+    color: #666;
+    margin: 20px 0;
+    max-width: 360px;
+}
+
+/* META */
+.meta {
+    margin-top: 15px;
+    font-size: 17px;
+    color: #888;
+}
+
+/*ABOUT_PAGE*/
+
+.about-text {
+    margin-top: 40px;
+    color: #000000;
+}
+
+.about-text h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    font-family: Playfair Display, serif;
+}
+
+.about-text p {
+    max-width: 710px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: #888;
+    line-height: 1.7;
+}
+
+.highlight {
+    font-style: italic;
+    color: #666;
+}
+
+/*Skills Page*/
+.skills {
+    margin-top: 40px;
+    color: #000000;
+}
+
+.skills h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    font-family: Playfair Display, serif;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+}
+
+.skills li {
+    background: #f9f9f9;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.skills li:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+/*Projects Page*/
+
+.projects {
+    margin-top: 5%;
+    color: #000000;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+
+.project-item {
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    margin: 10px;
+    max-width: 300px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+
+}
+
+.project-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.projects h2 {
+
+    font-size: 35px;
+    font-family: Playfair Display, serif;
+
+}
+
+.project-item h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: Playfair Display, serif;
+    font-weight: lighter;
+
+}
+
+.project-item p {
+    color: #666;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.5;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+/*  CONTACT PAGE */
+
+.contact {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+}
+
+.contact-box {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.contact-box h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-family: "Playfair Display", serif;
+}
+
+.contact-iframe {
+    width: 100%;
+    height: 520px;
+    border: none;
+    border-radius: 12px;
+}
+
+body.contact-page .card-bg {
+    display: none;
+}
+
+.contact-iframe {
+    height: 600px;
+}
+
+.contact-box {
+    padding-bottom: 20px;
+}
+
+/* Mobile*/
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 30px;
+        border-radius: 20px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .side-nav {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 420px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    body {
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .card {
+        height: auto;
+        /* THIS IS CRITICAL */
+        min-height: unset;
+    }
+}
+
+@media (max-width: 768px) {
+    .side-nav {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 20px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile {
+        position: static;
+        margin: 0 auto 15px;
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .text-area h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .text-area p {
+        text-align: center;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: flex-start;
+    }
+}
